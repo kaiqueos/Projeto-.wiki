@@ -1,5 +1,3 @@
-Apresentação do grupo
-
 Nome: Kaique Oliveira Santos
 TIA: 31897983
 
