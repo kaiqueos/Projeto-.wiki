@@ -5,7 +5,7 @@ Nome: Beatriz Marmo Scaglione
 TIA: 31811884
 
 Nome: Daiane Bastos
-TIA: 
+TIA: 31898750
 
 Nome: Thaís Yuri Sito
 TIA: 31847285
