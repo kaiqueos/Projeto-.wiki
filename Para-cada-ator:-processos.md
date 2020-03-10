@@ -10,6 +10,7 @@
 **Atendente**
 * visualiza pedido
 * finaliza pedido
+* cadastra cliente
 * verifica forma pagamento
 * emite nota fiscal
 
