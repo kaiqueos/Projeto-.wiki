@@ -1,1 +1,1 @@
-Bem-vindo a trabalho de desenvolvido para a matéria de projeto de software.
+Bem-vindo ao trabalho de desenvolvido para a matéria de projeto de software.
