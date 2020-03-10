@@ -1,6 +1,5 @@
-Atores: 
+   **Atores**: 
 
-* Pizzaria Express
 * Consumidor
 * Atendente
 * Gerente
