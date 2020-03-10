@@ -12,7 +12,6 @@
 * visualiza pedido
 * finaliza pedido
 * cadastra cliente
-* verifica forma pagamento
 * emite nota fiscal
 
 
@@ -27,7 +26,6 @@
 * confere nota fiscal
 * planeja rota
 * entrega pizza
-* <<recebe troco>>
 
 **Gerente**
 * determina carga de trabalho
