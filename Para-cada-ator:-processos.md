@@ -23,6 +23,7 @@
 * gerencia cardápio
 
 **Entregador**
+* confere pizza
 * confere nota fiscal
 * planeja rota
 * entrega pizza
