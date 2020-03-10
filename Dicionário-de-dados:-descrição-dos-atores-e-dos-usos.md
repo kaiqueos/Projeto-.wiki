@@ -24,20 +24,20 @@
 * gerencia cardápio - em caso de falta de produtos faz alterações no cardápio 
 
 **`Entregador`** é o responsável por confirmar o que foi produzido e fazer com que chegue ao consumidor dentro de tempo hábil;
-* confere pizza
-* confere nota fiscal
-* planeja rota
-* entrega pizza
+* confere pizza - verifica se o que vai para a entrega é o mesmo que está emitido no pedido
+* confere nota fiscal - verifica se os valores são condizentes com o pedido
+* planeja rota - traça melhor trajeto para otimizar tempo de entrega
+* entrega pizza - finaliza o processo iniciado pelo consumidor
 
 **`Gerente`**    é alguém que determina as necessidades de funcionários e produtos;
-* determina carga de trabalho
-* maximiza produção
-* gerencia desperdícios
-* contrata funcionários
+* determina carga de trabalho - verifica mão de obra necessária para conforme dias de maior demanda
+* maximiza produção - verifica quais processos são falho e os quais precisam de otimização
+* gerencia desperdícios - rastreia a quantidade de perdas durante a produção para maximizar custo
+* contrata funcionários - conforme a demanda o gerente poderá inserir novos funcionários no quadro da equipe
 
 **`Pizzaiolo`**  é responsável em produzir os pedido e fazer gestão da cozinha;
-* prepara ingredientes
-* verifica ingredientes acabando
-* recebe pedido
-* prepara pizza
-* assa pizza
+* prepara ingredientes - faz uma pré montagem dos produtos que serão utilizados no dia
+* verifica ingredientes acabando - caso não haja em estoque acionará a necessidade de retirar item do cardápio até nova entrega de produtos
+* recebe pedido - visualiza o que será produzido conforme apos confirmação do cliente
+* prepara pizza - inicia a montagem da pizza conforme os ingredientes
+* assa pizza - coloca a pizza no forno para finalizar e despachar o produto finalizado
