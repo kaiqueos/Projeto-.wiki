@@ -3,6 +3,7 @@
 * escolhe bebida
 * visualiza pedido
 * finaliza pedido
+* exclui pedido
 * faz login
 * faz cadastro
 * faz sugestão/reclamação
