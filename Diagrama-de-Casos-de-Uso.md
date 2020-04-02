@@ -1,0 +1,1 @@
+![](https://github.com/Beeaa/projetodesoftware/issues/1#issue-592959468)
