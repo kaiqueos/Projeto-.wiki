@@ -3,4 +3,4 @@ Será possível verificar as condições de uso, pré-  condição e pós-condi�
 
 **Através do seguinte link é possível acessar o arquivo em PDF **
 
-   [Especificação de Requisitos de Software](https://github.com/kaiqueos/Projeto-/blob/master/projeto%20de%20software_pizzaria%20express.pdf)
+[Especificação de Requisitos de Software](https://github.com/kaiqueos/Projeto-/blob/master/projeto%20de%20software_pizzaria%20express.pdf)
