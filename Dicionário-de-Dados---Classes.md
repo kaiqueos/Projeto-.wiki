@@ -7,3 +7,7 @@
 * Franquia: Local que é acionado para atender um determinado pedido. Franquias tem localizações distintas e força de trabalho distintas, permitindo assim o sistema atender a uma diversidade maior de clientes, sendo que a multiplicidade de franquias garante que mais pedidos possam ser produzidos e entregues. O esforço para a conclusão de vários pedidos é dividido entre as franquias.
 
 * Item: É um fragmento do pedido. É o objeto que sera físicamente produzido e consumido.
+
+* Cardápio: É uma coletânea de itens, uma lista dos produtos que estão disponíveis para serem importados em um pedido.
+
+* Promoção: Desconto do valor que pode estar sobre um pedido ou um item.
