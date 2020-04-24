@@ -8,7 +8,7 @@
 * [Cenário de negócio](https://github.com/kaiqueos/Projeto-/wiki/Cen%C3%A1rio-de-neg%C3%B3cio)
 * [Diagrama de classes](https://github.com/kaiqueos/Projeto-/wiki/Diagrama-de-Classes)
 * Dicionário de dados
-    * [Classes](https://github.com/kaiqueos/Projeto-/wiki/Dicion%C3%A1rio-de-dados:-classes)
+    * [Classes](https://github.com/kaiqueos/Projeto-/wiki/Dicion%C3%A1rio-de-dados-(classes))
     * [Atores e usos](https://github.com/kaiqueos/Projeto-/wiki/Dicion%C3%A1rio-de-dados-(descri%C3%A7%C3%A3o-dos-atores-e-dos-usos))
 * [Especificação de requisitos de software](https://github.com/kaiqueos/Projeto-/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos-de-Software)
 * [1.1 Protótipo de telas](https://github.com/kaiqueos/Projeto-/wiki/1.1-Prot%C3%B3tipo-de-telas)
