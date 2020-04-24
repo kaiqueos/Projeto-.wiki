@@ -3,3 +3,6 @@
 
 * [Home](https://github.com/kaiqueos/Projeto-/wiki)
 * [Apresentação do grupo](https://github.com/kaiqueos/Projeto-/wiki/Apresenta%C3%A7%C3%A3o-do-grupo)
+* [Atores](https://github.com/kaiqueos/Projeto-/wiki/Atores)
+    * [Processos](https://github.com/kaiqueos/Projeto-/wiki/Para-cada-ator:-processos)
+* [Cenário de negócio](https://github.com/kaiqueos/Projeto-/wiki/Cen%C3%A1rio-de-neg%C3%B3cio)
