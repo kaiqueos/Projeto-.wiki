@@ -19,6 +19,6 @@
     * [Tela 4 -  “Cadastre-se”](https://github.com/kaiqueos/Projeto-/blob/master/cadastro.jpeg)
     * [Tela 5 - "Cardápio"](https://github.com/kaiqueos/Projeto-/blob/master/cardapio.jpeg)
     * [Tela 6 -  "Acompanhar pedido"](https://github.com/kaiqueos/Projeto-/blob/master/acompanhar1.jpeg)
-        * [6.1 acompanhar pedido - exibição do menu](https://github.com/kaiqueos/Projeto-/blob/master/acompanhar2.jpeg)
-        * [6.2 acompanhar pedido - visualização do mapa](https://github.com/kaiqueos/Projeto-/blob/master/acompanhar3.jpeg)
+        * [6.1 exibição do menu](https://github.com/kaiqueos/Projeto-/blob/master/acompanhar2.jpeg)
+        * [6.2 visualização do mapa](https://github.com/kaiqueos/Projeto-/blob/master/acompanhar3.jpeg)
 * [Fontes](https://github.com/kaiqueos/Projeto-/wiki/Fontes)
