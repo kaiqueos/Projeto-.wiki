@@ -6,7 +6,7 @@
 * [Atores](https://github.com/kaiqueos/Projeto-/wiki/Atores)
     * [Processos](https://github.com/kaiqueos/Projeto-/wiki/Para-cada-ator:-processos)
 * [Cenário de negócio](https://github.com/kaiqueos/Projeto-/wiki/Cen%C3%A1rio-de-neg%C3%B3cio)
-* [Diagrama de classes](https://github.com/kaiqueos/Projeto-/wiki/Diagrama-de-Classes)
+* [Diagrama de classes](https://github.com/kaiqueos/Projeto-/blob/master/diagramaClasses_novo_PizzariaExpress.jpg)
 * Dicionário de dados
     * [Classes](https://github.com/kaiqueos/Projeto-/wiki/Dicion%C3%A1rio-de-dados-(classes))
     * [Atores e usos](https://github.com/kaiqueos/Projeto-/wiki/Dicion%C3%A1rio-de-dados-(descri%C3%A7%C3%A3o-dos-atores-e-dos-usos))
@@ -20,4 +20,5 @@
     * [Tela 6 -  "Acompanhar pedido"](https://github.com/kaiqueos/Projeto-/blob/master/acompanhar1.jpeg)
         * [6.1 exibição do menu](https://github.com/kaiqueos/Projeto-/blob/master/acompanhar2.jpeg)
         * [6.2 visualização do mapa](https://github.com/kaiqueos/Projeto-/blob/master/acompanhar3.jpeg)
+
 * [Fontes](https://github.com/kaiqueos/Projeto-/wiki/Fontes)
