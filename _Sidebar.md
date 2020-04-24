@@ -10,3 +10,5 @@
 * Dicionário de dados
     * [Classes](https://github.com/kaiqueos/Projeto-/wiki/Dicion%C3%A1rio-de-dados:-classes)
     * [Atores e usos](https://github.com/kaiqueos/Projeto-/wiki/Dicion%C3%A1rio-de-dados-(descri%C3%A7%C3%A3o-dos-atores-e-dos-usos))
+* [Especificação de requisitos de software](https://github.com/kaiqueos/Projeto-/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos-de-Software)
+* [Fontes](https://github.com/kaiqueos/Projeto-/wiki/Fontes)
