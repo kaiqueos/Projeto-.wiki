@@ -1,7 +1,5 @@
 
 ***
-
-### Dicionário de dados (classes)
 * **Cliente**: Ator que interage com o sistema, é aquele que consome os serviços disponibilizados, este vaga entre os cenários que podem ocorrer dentro do sistema tomadno as decisões.
 
 * **Pedido**: A lista de produtos que está para ser consumido pelo cliente. Todos os produtos associados a um determinado cliente são um “pedido” dês de sua formulação até o momento em que é entregue para o destinatário.
