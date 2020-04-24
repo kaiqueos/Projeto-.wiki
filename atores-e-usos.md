@@ -1,4 +1,4 @@
-Dicionário de dados (descrição dos atores e dos usos)
+### Dicionário de dados (descrição dos atores e dos usos)
 
 **Consumidor**
 * escolhe pizza - opção de verificar as opções do cardápio
