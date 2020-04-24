@@ -1,3 +1,5 @@
+Dicionário de dados (descrição dos atores e dos usos)
+
 **Consumidor**
 * escolhe pizza - opção de verificar as opções do cardápio
 * escolhe bebida - o cliente pode ou não inserir uma bebida no pedido
