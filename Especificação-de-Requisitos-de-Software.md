@@ -7,6 +7,7 @@ Dessa forma, é apresentado os casos de uso que tem relação com a parte princi
 
 Será possível verificar as condições de uso, pré- condição e pós-condição e informações gerais de cada caso de uso.
 
-[Especificação de Requisitos de Software](https://github.com/kaiqueos/Projeto-/blob/master/projeto%20de%20software_pizzaria%20express.pdf)
+[Especificação de Requisitos de Software]
+https://github.com/kaiqueos/Projeto-/blob/master/projeto%20de%20software_pizzaria%20express.pdf
 
 ***
