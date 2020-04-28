@@ -4,4 +4,4 @@ Dessa forma, é apresentado os casos de uso que tem relação com a parte princi
 
 Será possível verificar as condições de uso, pré- condição e pós-condição e informações gerais de cada caso de uso.
 
-[PDF: especificação de requisitos de software](https://docs.google.com/document/d/1ijRsLiYNSbLF9HgpPhWYvw334M3F6oCiRvuyUysTEpY/edit)
+[especificação de requisitos de software](https://docs.google.com/document/d/1ijRsLiYNSbLF9HgpPhWYvw334M3F6oCiRvuyUysTEpY/edit)
