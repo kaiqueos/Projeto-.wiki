@@ -6,6 +6,7 @@
 * [Atores](https://github.com/kaiqueos/Projeto-/wiki/Atores)
     * [Processos](https://github.com/kaiqueos/Projeto-/wiki/Para-cada-ator:-processos)
 * [Cenário de negócio](https://github.com/kaiqueos/Projeto-/wiki/Cen%C3%A1rio-de-neg%C3%B3cio)
+* [Caso de Uso](https://github.com/kaiqueos/Projeto-/wiki/Caso-de-uso)
 * [Diagrama de classes](https://github.com/kaiqueos/Projeto-/wiki/Diagrama-de-Classes)
 * [Especificação de Requisitos de Software](https://github.com/kaiqueos/Projeto-/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos-de-Software)
 * Dicionário de dados
