@@ -8,6 +8,9 @@
 * [Cenário de negócio](https://github.com/kaiqueos/Projeto-/wiki/Cen%C3%A1rio-de-neg%C3%B3cio)
 * [Caso de Uso](https://github.com/kaiqueos/Projeto-/wiki/Caso-de-uso)
 * [Diagrama de classes](https://github.com/kaiqueos/Projeto-/wiki/Diagrama-de-Classes)
+* [Diagramas de Sequencia:]
+    * [Afiliação](https://github.com/kaiqueos/Projeto-/blob/master/DiagramaSequencia_afilia%C3%A7%C3%A3o.jpg)
+
 * [Especificação de Requisitos de Software](https://github.com/kaiqueos/Projeto-/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos-de-Software)
 * Dicionário de dados
     * [Classes](https://github.com/kaiqueos/Projeto-/wiki/Dicion%C3%A1rio-de-dados-(classes))
