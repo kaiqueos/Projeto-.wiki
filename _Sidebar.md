@@ -11,6 +11,7 @@
 * Diagramas de Sequencia:
     * [Afiliação](https://github.com/kaiqueos/Projeto-/blob/master/DiagramaSequencia_afilia%C3%A7%C3%A3o.jpg)
     * [Busca Pedido](https://github.com/Beeaa/projetodesoftware/issues/3#issue-632801866)
+    * [Entrega do Pedido](https://github.com/kaiqueos/Projeto-/wiki/Entrega-do-pedido)
 * [Especificação de Requisitos de Software](https://github.com/kaiqueos/Projeto-/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos-de-Software)
 * Dicionário de dados
     * [Classes](https://github.com/kaiqueos/Projeto-/wiki/Dicion%C3%A1rio-de-dados-(classes))
