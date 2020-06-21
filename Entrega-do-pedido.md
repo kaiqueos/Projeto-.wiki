@@ -1,1 +1,1 @@
-![s](https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:6c0f1573-712c-45cc-96b7-2a64eb56782e)![Thaís Yuri Saito](https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:6c0f1573-712c-45cc-96b7-2a64eb56782e)
+![Thaís Yuri Saito](https://scontent.fcgh9-1.fna.fbcdn.net/v/t1.0-9/104645430_1903240183141606_4780522675875329556_o.jpg?_nc_cat=107&_nc_sid=730e14&_nc_ohc=eGIcXIzzOW0AX_nFQ6q&_nc_ht=scontent.fcgh9-1.fna&oh=36af5bd5413ca997724b618771ccea14&oe=5F143588)
